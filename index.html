@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Micro Tycoon 3D – Prototype</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hud">
+    <div class="pill"><div class="k">Saldo</div><div class="v" id="hudMoney">0 kr</div></div>
+    <div class="pill"><div class="k">Inkomst / sek</div><div class="v" id="hudRps">0 kr/s</div></div>
+    <div class="pill"><div class="k">Kunder</div><div class="v" id="hudCustomers">0</div></div>
+    <div class="pill wide"><div class="k">Kontroller</div><div class="v small">WASD • Mus = titta • Shift = spring • Plocka mynt • Gå till kiosken och tryck <b>E</b></div></div>
+  </div>
+
+  <div id="shopOverlay" class="overlay hidden" aria-hidden="true">
+    <div class="panel">
+      <div class="panelTop">
+        <div>
+          <h2>Shop</h2>
+          <div class="muted">Köp upgrades → byggnader dyker upp i 3D → kunder betalar.</div>
+        </div>
+        <button id="closeShop" class="btn">Stäng (Esc)</button>
+      </div>
+
+      <div id="shopList" class="shop"></div>
+
+      <div class="panelBottom muted">
+        Tips: Köp <b>Annonser</b> för fler kunder. Köp <b>Kiosk</b> för större betalningar.
+      </div>
+    </div>
+  </div>
+
+  <div class="hint" id="hint"></div>
+
+  <canvas id="c"></canvas>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
